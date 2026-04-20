@@ -1,0 +1,16 @@
+[
+  {
+    "id": "f703073e-2797-41a7-9e5c-c07f1a442332",
+    "name": "Aiman",
+    "email": "mdaimanshafi@gmail.com",
+    "password": "Aiman@123",
+    "createdAt": "2026-04-19T18:34:22.872Z"
+  },
+  {
+    "id": "93c7be8c-f3a2-41df-a57e-a8d28f962af7",
+    "name": "Hricha",
+    "email": "test@gmail.com",
+    "password": "Hricha@123",
+    "createdAt": "2026-04-20T10:43:48.247Z"
+  }
+]
